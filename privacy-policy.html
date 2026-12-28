@@ -60,7 +60,7 @@
 <div class="wrap">
 
   <h1>SkateFlow</h1>
-  <p class="muted">Privacy Policy / Informativa sulla privacy — Luglio 2026 / July 2026</p>
+  <p class="muted">Privacy Policy / Informativa sulla privacy — Dicembre 2026 / December 2026</p>
 
   <!-- ══════════════════════ ITALIANO ══════════════════════ -->
   <section class="lang-block" lang="it">
@@ -78,7 +78,9 @@
     <ul>
       <li><strong>Dati account:</strong> email e password (gestite tramite Supabase Auth; la password non è mai visibile in chiaro), nome visualizzato e, se scegli di caricarla, la foto profilo.</li>
       <li><strong>Contenuti creati da te nell'app:</strong> allenamenti (diario, valutazioni, foto delle sessioni), abitudini e completamenti, obiettivi e tappe, note (incluse note vocali registrate con il microfono), timer e risultati.</li>
-      <li><strong>Per il ruolo allenatore:</strong> dati degli atleti inseriti dall'allenatore stesso — nomi, orari e presenze, stato dei pagamenti, scadenza del certificato medico e altre note.</li>
+      <li><strong>Per il ruolo allenatore:</strong> dati degli atleti inseriti dall'allenatore stesso — nomi, orari e presenze, stato dei pagamenti, data di nascita, contatti, contatto di emergenza, scadenza del certificato medico, feedback, note vocali e altre note.</li>
+      <li><strong>Dati sugli acquisti:</strong> se ti abboni a SkateFlow Pro, riceviamo lo stato dell'abbonamento (piano, date, identificativo della transazione). Non riceviamo mai i dati della tua carta: il pagamento è gestito da Google Play.</li>
+      <li><strong>Dati tecnici:</strong> i fornitori elencati sotto ricevono i dati necessari alla connessione, come indirizzo IP, modello del dispositivo e versione dell'app.</li>
       <li><strong>Messaggi di feedback:</strong> se decidi di inviarci un feedback dall'app, conserviamo il messaggio associato al tuo account.</li>
     </ul>
 
@@ -87,13 +89,26 @@
     <div class="card">
       <ul>
         <li>Nessuna pubblicità.</li>
-        <li>Nessun analytics di terze parti.</li>
-        <li>Nessuna vendita o cessione di dati a terzi.</li>
+        <li>Nessun profilo pubblicitario o di marketing.</li>
+        <li>Nessuna vendita dei tuoi dati.</li>
       </ul>
     </div>
 
+    <h3>Fornitori che trattano dati per noi</h3>
+    <ul>
+      <li><strong>Supabase</strong> — account, database e file.</li>
+      <li><strong>Google Play</strong> — distribuzione dell'app, pagamenti e segnalazioni di arresto anomalo.</li>
+      <li><strong>RevenueCat</strong> — verifica e gestione degli abbonamenti: riceve un identificativo interno del tuo account, i dati dell'acquisto e informazioni tecniche sul dispositivo. Non riceve il contenuto del tuo diario né i dati degli atleti.</li>
+      <li><strong>Expo</strong> — consegna degli aggiornamenti dell'app: riceve dati tecnici di connessione.</li>
+    </ul>
+    <p>Alcuni fornitori possono trattare dati anche fuori dall'Unione Europea.</p>
+
+    <h3>Atleti e minorenni</h3>
+    <p>Gli allenatori possono inserire dati di atleti, anche minorenni. L'allenatore deve avere il diritto di farlo e, quando serve, il consenso dell'atleta o di chi ne ha la responsabilità genitoriale. Dovrebbe inserire solo i dati necessari: per il certificato medico l'app chiede solo la data di scadenza, non il certificato né informazioni sulla salute.</p>
+    <p>Questi dati sono visibili solo all'account dell'allenatore che li ha inseriti. L'atleta, o chi ne ha la responsabilità, può chiederne la correzione o la cancellazione all'allenatore oppure a noi via email.</p>
+
     <h3>Dove sono archiviati i dati</h3>
-    <p>Tutti i dati sono archiviati su <strong>Supabase</strong> (database e storage) e trasmessi esclusivamente tramite connessioni cifrate <strong>HTTPS</strong>. L'accesso ai dati è protetto da regole di sicurezza a livello di riga (Row Level Security): ogni utente può accedere solo ai propri dati.</p>
+    <p>Il diario, i file e i dati degli atleti sono archiviati su <strong>Supabase</strong>, in Irlanda (Unione Europea), e trasmessi esclusivamente tramite connessioni cifrate <strong>HTTPS</strong>. L'accesso ai dati è protetto da regole di sicurezza a livello di riga (Row Level Security): ogni utente può accedere solo ai propri dati. La foto profilo è raggiungibile da chi ne conosce l'indirizzo web completo.</p>
 
     <h3>Permessi usati dall'app</h3>
     <ul>
@@ -102,7 +117,7 @@
     </ul>
 
     <h3>Conservazione ed eliminazione dei dati</h3>
-    <p>I dati restano archiviati finché il tuo account è attivo. Puoi eliminare il tuo account e tutti i dati in qualsiasi momento direttamente dall'app (<strong>Impostazioni → Elimina account</strong>) oppure inviando una richiesta a <a href="mailto:springtechstudio@gmail.com">springtechstudio@gmail.com</a>. Per i dettagli vedi la pagina dedicata alla <a href="account-deletion.html">cancellazione dell'account</a>.</p>
+    <p>I dati restano archiviati finché il tuo account è attivo. Puoi eliminare il tuo account e tutti i dati in qualsiasi momento direttamente dall'app (<strong>Impostazioni → Elimina account</strong>) oppure inviando una richiesta a <a href="mailto:springtechstudio@gmail.com">springtechstudio@gmail.com</a>. Per i dettagli vedi la pagina dedicata alla <a href="account-deletion.html">cancellazione dell'account</a>. Google Play e RevenueCat possono conservare i dati degli acquisti per il tempo richiesto dalla legge. Eliminare l'account non annulla l'abbonamento: va disdetto da Google Play.</p>
 
     <h3>I tuoi diritti</h3>
     <p>Puoi richiedere in qualsiasi momento l'accesso, la rettifica o la cancellazione dei tuoi dati scrivendo a <a href="mailto:springtechstudio@gmail.com">springtechstudio@gmail.com</a>.</p>
@@ -127,7 +142,9 @@
     <ul>
       <li><strong>Account data:</strong> email and password (handled via Supabase Auth; the password is never visible in plain text), display name and, if you choose to upload one, your profile picture.</li>
       <li><strong>Content you create in the app:</strong> training sessions (journal, ratings, session photos), habits and completions, goals and milestones, notes (including voice notes recorded with the microphone), timers and results.</li>
-      <li><strong>For the coach role:</strong> athlete data entered by the coach — names, schedules and attendance, payment status, medical certificate expiry and other notes.</li>
+      <li><strong>For the coach role:</strong> athlete data entered by the coach — names, schedules and attendance, payment status, date of birth, contact details, emergency contact, medical certificate expiry, feedback, voice notes and other notes.</li>
+      <li><strong>Purchase data:</strong> if you subscribe to SkateFlow Pro, we receive the subscription status (plan, dates, transaction identifier). We never receive your card details: payment is handled by Google Play.</li>
+      <li><strong>Technical data:</strong> the providers listed below receive the data needed for the connection, such as IP address, device model and app version.</li>
       <li><strong>Feedback messages:</strong> if you choose to send us feedback from within the app, we store the message associated with your account.</li>
     </ul>
 
@@ -136,13 +153,26 @@
     <div class="card">
       <ul>
         <li>No advertising.</li>
-        <li>No third-party analytics.</li>
-        <li>No selling or sharing of data with third parties.</li>
+        <li>No advertising or marketing profiles.</li>
+        <li>No selling of your data.</li>
       </ul>
     </div>
 
+    <h3>Providers that process data for us</h3>
+    <ul>
+      <li><strong>Supabase</strong> — accounts, database and files.</li>
+      <li><strong>Google Play</strong> — app distribution, payments and crash reports.</li>
+      <li><strong>RevenueCat</strong> — subscription verification and management: it receives an internal identifier of your account, purchase data and technical device information. It does not receive your journal content or athlete data.</li>
+      <li><strong>Expo</strong> — delivery of app updates: it receives technical connection data.</li>
+    </ul>
+    <p>Some providers may also process data outside the European Union.</p>
+
+    <h3>Athletes and minors</h3>
+    <p>Coaches can enter data about athletes, including minors. The coach must be entitled to do so and, where required, have the consent of the athlete or of the person with parental responsibility. Coaches should enter only the data they need: for the medical certificate the app asks only for the expiry date, not the certificate or any health information.</p>
+    <p>This data is visible only to the account of the coach who entered it. The athlete, or the person responsible for them, can ask the coach, or us by email, to correct or delete it.</p>
+
     <h3>Where the data is stored</h3>
-    <p>All data is stored on <strong>Supabase</strong> (database and storage) and transmitted exclusively over encrypted <strong>HTTPS</strong> connections. Access to the data is protected by Row Level Security rules: each user can only access their own data.</p>
+    <p>Your journal, files and athlete data are stored on <strong>Supabase</strong>, in Ireland (European Union), and transmitted exclusively over encrypted <strong>HTTPS</strong> connections. Access to the data is protected by Row Level Security rules: each user can only access their own data. Your profile picture can be reached by anyone who knows its full web address.</p>
 
     <h3>Permissions used by the app</h3>
     <ul>
@@ -151,7 +181,7 @@
     </ul>
 
     <h3>Data retention and deletion</h3>
-    <p>Your data is kept for as long as your account is active. You can delete your account and all data at any time directly from the app (<strong>Settings → Delete account</strong>) or by sending a request to <a href="mailto:springtechstudio@gmail.com">springtechstudio@gmail.com</a>. See the dedicated <a href="account-deletion.html">account deletion</a> page for details.</p>
+    <p>Your data is kept for as long as your account is active. You can delete your account and all data at any time directly from the app (<strong>Settings → Delete account</strong>) or by sending a request to <a href="mailto:springtechstudio@gmail.com">springtechstudio@gmail.com</a>. See the dedicated <a href="account-deletion.html">account deletion</a> page for details. Google Play and RevenueCat may keep purchase records for as long as the law requires. Deleting your account does not cancel your subscription: cancel it in Google Play.</p>
 
     <h3>Your rights</h3>
     <p>You can request access to, rectification of, or deletion of your data at any time by writing to <a href="mailto:springtechstudio@gmail.com">springtechstudio@gmail.com</a>.</p>
@@ -162,7 +192,7 @@
 
   <footer>
     SkateFlow — Spring Tech Studio · <a href="mailto:springtechstudio@gmail.com">springtechstudio@gmail.com</a><br>
-    Ultimo aggiornamento / Last updated: luglio 2026 / July 2026
+    Ultimo aggiornamento / Last updated: dicembre 2026 / December 2026
   </footer>
 
 </div>
